@@ -1,0 +1,165 @@
+body {
+    background-color: cadetblue;
+    text-align: center;
+}
+
+header {
+    background-color: maroon;
+}
+
+nav {
+    background-color: lightgray;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+#intro {
+    background-color: lightyellow;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-section-content h2 {
+    background-color: lightsalmon;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    font-size: 24px;
+    margin-bottom: 50;
+}
+
+#bestsellers,
+footers {
+    background-color: lightgray;
+}
+
+header,
+nav,
+#intro,
+#main-section #bestsellers,
+footer {
+    border: 1px solid black;
+}
+
+header,
+nav,
+#main-section {
+    border-radius: 10px;
+}
+
+header h1 {
+    color: white;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+}
+
+h2,
+p {
+    color: darkblue;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+tr:last-child {
+    color: red;
+}
+
+span {
+    color: hotpink;
+}
+
+footer p:first-child span {
+    color: goldenrod;
+}
+
+.teacher-info {
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    width: 400px;
+    box-shadow: 6px 0px 21px -3px #333333;
+}
+
+button {
+    background-color: lightpink;
+    color: black;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    position: fixed;
+    right: 50px;
+    bottom: 40px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li a {
+    text-decoration: none;
+    color: brown;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+list a:hover {
+    color: red;
+}
+
+p {
+    font-size: 18px;
+}
+
+h3 {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+}
+
+nav li {
+    margin: 10px;
+    padding: 5px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.teacher-info div {
+    margin-left: 50px;
+}
+
+.main-section-content {
+    padding: 20px;
+}
+
+table {
+    margin: auto;
+}
+
+th,
+td {
+    padding: 10px;
+}
+
+footer {
+    padding: 20px;
+}
+
+#bestsellers h2 {
+    padding: 20px;
+}
+
+ol il {
+    margin-bottom: 20px;
+}
+
+#book-review p,
+#book-review h3 {
+    position: relative;
+    left: 40%;
+    width: 400px;
+}
